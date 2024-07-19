@@ -24,7 +24,9 @@ public class HighscoreTable : MonoBehaviour
 
         float loadedTimer = PlayerPrefs.GetFloat("TimerValue", 0f); 
         int h = Mathf.FloorToInt(loadedTimer);
-        AddHighscoreEntry(h, "Oliuhyoiuhiuhihuga");
+
+
+        AddHighscoreEntry(h, "Enzo");
         
 
         // AddHighscoreEntry(566, "Plfapsfjasfjnas");

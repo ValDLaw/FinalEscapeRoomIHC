@@ -41,5 +41,5 @@ MonoBehaviour:
   systemSplashScreen: {fileID: 0}
   systemSplashScreenType: 0
   _systemLoadingScreenBackground: 0
-  ovrPluginMd5Win64: 33685b25e1b4f2b6c1632069bc8878364aff5327ded4ca3f066df73aa106ab41
-  ovrPluginMd5Android: b9e59102e373e2d7a97cd1dbe38cac15bda5ca2e2d8e3d4cee6d2f4cbbfa05fe
+  ovrPluginMd5Win64: 33685b25e1b4f2b6c1632069bc887836234fa4d0b12c7aefc3c8796a4da52873
+  ovrPluginMd5Android: b9e59102e373e2d7a97cd1dbe38cac158d95a7d66a6cd5f26dcbba9de2798b9d
