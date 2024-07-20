@@ -187,15 +187,20 @@ public class OVRVirtualKeyboardMyControls : MonoBehaviour
         }
     }
 
-    public void ShowHideKeyboard()
+    public void ShowHideKeyboard(Transform pos)
     {
-        if (keyboard.gameObject.activeInHierarchy)
+        if (!keyboard.gameObject.activeInHierarchy)
+        {
+            ShowKeyboard();
+            keyboard.transform.SetPositionAndRotation(pos.position, Quaternion.identity);
+        }
+        else if (keyboard.transform.position == pos.position)
         {
             HideKeyboard();
         }
         else
         {
-            ShowKeyboard();
+            keyboard.transform.SetPositionAndRotation(pos.position, Quaternion.identity);
         }
     }
 
