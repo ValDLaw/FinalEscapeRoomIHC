@@ -26,7 +26,7 @@ public class HighscoreTable : MonoBehaviour
         int h = Mathf.FloorToInt(loadedTimer);
 
 
-        AddHighscoreEntry(h, "Enzo");
+        AddHighscoreEntry(h, "Valeria");
         
 
         // AddHighscoreEntry(566, "Plfapsfjasfjnas");
